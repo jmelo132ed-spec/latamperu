@@ -22,4 +22,35 @@ npm run build
 npm start
 ```
 
+El comando `npm start` usa el puerto de la variable `PORT`. Si no existe, usa el puerto 3000.
+
 Si publicas el sitio en un dominio propio, define `SITE_URL` con esa dirección para el sitemap.
+
+## Subir a GitHub
+
+1. Crea un repositorio vacío en GitHub.
+2. En la carpeta del proyecto:
+
+```bash
+git init
+git add .
+git commit -m "Landing LATAM Peru"
+git branch -M main
+git remote add origin https://github.com/TU_USUARIO/TU_REPOSITORIO.git
+git push -u origin main
+```
+
+No subas `node_modules` ni `.next`. Esas carpetas ya están en `.gitignore`.
+
+## Desplegar en Render
+
+1. Entra a [Render](https://render.com) y crea un **Web Service**.
+2. Conecta el repositorio de GitHub.
+3. Usa estos valores:
+   - Runtime: `Node`
+   - Build Command: `npm ci && npm run build`
+   - Start Command: `npm start`
+   - Node: `22`
+4. Publica el servicio. Render asigna el puerto automáticamente.
+
+El archivo `render.yaml` deja esa misma configuración lista si prefieres crear el servicio desde un Blueprint.
