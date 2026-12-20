@@ -3,7 +3,8 @@ import { LegalPage } from "@/components/legal-page";
 
 export const metadata: Metadata = {
   title: "Política de privacidad",
-  description: "Cómo se tratan los datos enviados desde el formulario de contacto.",
+  description:
+    "Cómo se tratan los datos de visitas y del formulario de contacto.",
 };
 
 export default function PrivacyPage() {
@@ -31,6 +32,14 @@ export default function PrivacyPage() {
         permanente que consultar o borrar aquí. Puedes ejercer tus derechos de
         acceso, rectificación, cancelación y oposición escribiendo desde la
         página de contacto.
+      </p>
+      <h2 className="font-heading text-2xl text-[#142033]">Visitas al sitio</h2>
+      <p>
+        Cuando alguien entra a una página, el servidor registra la dirección IP,
+        el tipo de dispositivo, el sistema operativo y el país aproximado de esa
+        conexión. El país se consulta con el servicio ipwho.is a partir de la IP.
+        Esa información se envía al operador del sitio por Telegram para saber
+        quién visita la landing. No se muestra a otros visitantes.
       </p>
       <h2 className="font-heading text-2xl text-[#142033]">Enlaces externos</h2>
       <p>

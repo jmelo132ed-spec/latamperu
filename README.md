@@ -51,6 +51,18 @@ No subas `node_modules` ni `.next`. Esas carpetas ya están en `.gitignore`.
    - Build Command: `npm ci && npm run build`
    - Start Command: `npm start`
    - Node: `22`
-4. Publica el servicio. Render asigna el puerto automáticamente.
+4. En **Environment**, agrega `TELEGRAM_BOT_TOKEN` y `TELEGRAM_CHAT_ID`.
+5. Publica el servicio. Render asigna el puerto automáticamente.
 
 El archivo `render.yaml` deja esa misma configuración lista si prefieres crear el servicio desde un Blueprint.
+
+## Avisos de visitas por Telegram
+
+Cada entrada a una página envía un mensaje con la IP, el país en bandera y el dispositivo: celular o PC, más el sistema si es iOS o Android.
+
+1. En Telegram abre `@BotFather`, crea un bot y copia el token.
+2. Escríbele un mensaje a tu bot.
+3. Abre `https://api.telegram.org/botTU_TOKEN/getUpdates` y copia el número `chat.id`.
+4. En Render, guarda esos dos valores como `TELEGRAM_BOT_TOKEN` y `TELEGRAM_CHAT_ID`.
+
+Si esas variables no están configuradas, la página sigue funcionando y no envía avisos.

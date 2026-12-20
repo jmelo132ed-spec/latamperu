@@ -14,8 +14,10 @@ export default function CookiesPage() {
       </p>
       <p>
         Solo guarda en el almacenamiento local del navegador la preferencia del
-        aviso de cookies, para no volver a mostrarlo en la misma visita. Puedes
-        borrar ese dato desde la configuración de tu navegador.
+        aviso de cookies, para no volver a mostrarlo en la misma visita. También
+        usa el almacenamiento de sesión para no repetir el aviso de una misma
+        página durante la visita. Puedes borrar esos datos desde la
+        configuración de tu navegador.
       </p>
       <p>
         Si sales hacia latam.com, ese sitio puede usar sus propias cookies.
